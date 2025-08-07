@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <center><title>Bio-Data</title>
+</head>
+<body>
+
+    <h2>Bio-Data</h2>
+
+    <table border="1" cellpadding="10" cellspacing="10">
+        <tr>
+            <td>Full Name</td>
+            <td>Dinesh M</td>
+        </tr>
+        <tr>
+            <td>Date of Birth</td>
+            <td>23rd feb 2004</td>
+        </tr>
+        <tr>
+            <td>Gender</td>
+            <td>Male</td>
+        </tr>
+        <tr>
+            <td>Father's Name</td>
+            <td>G.Maharasan</td>
+        </tr>
+        <tr>
+            <td>Mother's Name</td>
+            <td>M.Thennarasi</td>
+        </tr>
+        <tr>
+            <td>Contact Number</td>
+            <td>9360815380</td>
+        </tr>
+        <tr>
+            <td>Email ID</td>
+            <td>dineshdinesh48766@gmail.com</td>
+        </tr>
+        <tr>
+            <td>Address</td>
+            <td>123, MG Road, Chennai, Tamil Nadu - 600001</td>
+        </tr>
+        <tr>
+            <td>Educational Qualification</td>
+            <td>
+                B.Tech Information Technology<br>
+                VSB College University, 2025<br>
+                8.5 CGPA
+            </td>
+        </tr>
+        <tr>
+            <td>Skills</td>
+            <td>HTML, CSS, JavaScript, Python</td>
+        </tr>
+        <tr>
+            <td>Languages Known</td>
+            <td>English, Tamil,</td>
+        </tr>
+        <tr>
+            <td>Hobbies</td>
+            <td>Gaming, Traveling</td>
+        </tr>
+        <tr>
+            <td>Date</td>
+            <td>04-08-2025</td>
+        </tr>
+        <tr>
+            <td>Signature</td>
+            <td>________</td>
+        </tr>
+    </table>
+
+</body>
+</html>
